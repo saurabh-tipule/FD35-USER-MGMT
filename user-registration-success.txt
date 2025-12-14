@@ -1,0 +1,35 @@
+
+Dear {{FIRST_NAME}},
+
+Thank you for registering with us! 🎉  
+We are happy to inform you that your account has been created successfully.
+
+Here are your registration details:
+
+-----------------------------------------
+Full Name   : {{FULL_NAME}}
+Username    : {{USER_NAME}}
+Password    : {{PASS_WORD}}
+Phone No    : {{PHONE_NO}}
+Registered On : {{REGISTERED_DATE}}
+-----------------------------------------
+
+You can now log in to your account and start using our services.
+
+To unlock your account:
+
+1. Log in using the temporary password
+2. You will be prompted to set a new password
+3. Once updated, your account will be unlocked
+
+If you did not perform this registration or have any questions, please contact our support team immediately.
+
+Support Email: support@yourcompany.com  
+Website      : www.abc.com
+
+We’re excited to have you onboard!
+
+Best Regards,  
+Customer Support Team  
+Your Company Name
+
